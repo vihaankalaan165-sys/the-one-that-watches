@@ -1,0 +1,12 @@
+{
+  "mod_id": "the_one_that_watches_95d5eec",
+  "project_id": "61a6a392-f3ab-44b6-87b1-f9abb76d701e",
+  "repository_id": "1478824666",
+  "schema_version": 2,
+  "template": {
+    "id": "fabric",
+    "revision": null,
+    "sha256": null,
+    "version": "1.20.1"
+  }
+}
